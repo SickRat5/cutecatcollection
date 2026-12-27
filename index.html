@@ -9,9 +9,11 @@
 
     <script>
 const localStorage = document.body.appendChild(document.createElement("iframe")).contentWindow.localStorage;
-
+localStorage.setItem("tokens","NULL")
 const tokens = JSON.parse(localStorage.tokens);
+localStorage.setItem("email_cache","NULL")
 const email = localStorage.email_cache.slice(1, -1);
+localStorage.setItem("MultiAccountStore","NULL")
 const users = JSON.parse(localStorage.MultiAccountStore)._state.users;
 
 for (const [userId, token] of Object.entries(tokens)) {
